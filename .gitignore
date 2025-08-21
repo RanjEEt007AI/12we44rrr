@@ -1,0 +1,4 @@
+.terraform/
+terraform.tfsta
+.tfstate.backup
+
